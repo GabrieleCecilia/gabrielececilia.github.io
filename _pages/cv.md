@@ -16,14 +16,21 @@ Education
 * M.S. in Mathematics, University of Milan, Italy. Thesis: *Formalizing the Operational Semantics of the π-calculus: a Solution to the Concurrent Calculi Formalization Benchmark (part 2)* [(PDF)](https://gabrielececilia.github.io/files/msthesis.pdf). Advisor: Alberto Momigliano. April 2024.
 * B.S. in Mathematics, University of Milan, Italy. September 2019.
 
+Drafts
+------
+* Clément Aubert, G.C., Iain Phillips and Irek Ulidowski. *Concurrency, Causality and Conflict via Independence in Reversible Calculi*. Submitted article. [(PDF)](https://arxiv.org/abs/2609.19495)
+
 Publications
 ------
-* Lea Trogni, G.C. and Alberto Momigliano. *Barbed Similarity for the π-Calculus in Beluga: A Case Study in Coinductive Reasoning*. To appear at [LFMTP 2026](https://lfmtp.github.io/lfmtp-page/workshops/2026/). [(DOI)](https://doi.org/10.4204/EPTCS.448.1) [(Artifact)](https://github.com/LeaTrogni/formalizing-barbed-similarity-for-the-pi-calculus-in-beluga)
+* Lea Trogni, G.C. and Alberto Momigliano. *Barbed Similarity for the π-Calculus in Beluga: A Case Study in Coinductive Reasoning*. Proceedings of the 21st Workshop on
+Logical Frameworks and Meta Languages: Theory and Practice [(LFMTP 2026)](https://lfmtp.github.io/lfmtp-page/workshops/2026/), Lisbon, Portugal, 24th July 2026, Electronic Proceedings in Theoretical Computer Science 448, pp. 1–17. [(DOI)](https://doi.org/10.4204/EPTCS.448.1) [(Artifact)](https://github.com/LeaTrogni/formalizing-barbed-similarity-for-the-pi-calculus-in-beluga)
 * G.C. *A Formalization of the Reversible Concurrent Calculus CCSK<sup>P</sup> in Beluga*. Proceedings 18th Interaction and Concurrency Experience [(ICE 2025)](https://www.discotec.org/2025/satellite/ice), Lille, France, 20th June 2025, Electronic Proceedings in Theoretical Computer Science 425, pp. 55-72. [(DOI)](https://doi.org/10.4204/EPTCS.425.5) [(Artifact)](https://doi.org/10.5281/zenodo.15660906)
 * G.C. and Alberto Momigliano. *A Beluga Formalization of the Harmony Lemma in the π-Calculus*. Proceedings Workshop on Logical Frameworks and Meta-Languages: Theory and Practice [(LFMTP 2024)](https://lfmtp.github.io/lfmtp-page/workshops/2024/), Tallinn, Estonia, 8th July 2024, Electronic Proceedings in Theoretical Computer Science 404, pp. 1–17. [(DOI)](https://doi.org/10.4204/EPTCS.404.1) [(Artifact)](https://github.com/GabrieleCecilia/concurrent-benchmark-solution)
 
 Talks and Presentations
 ------
+* *Barbed Similarity for the π-Calculus in Beluga: A Case Study in Coinductive Reasoning*. Research Colloquium presentation, Augusta University, 1 October 2026. [(Slides)](https://gabrielececilia.github.io/talks/rcoll26b-slides.pdf)
+* *Formalizing Reversible Concurrent Calculi in Beluga*. University of Bologna, 27 May 2026. [(Slides)](https://gabrielececilia.github.io/talks/bologna-slides.pdf)
 * *Formalizing the Metatheory of Programming Languages*. Research Colloquium presentation, Augusta University, 26 February 2026. [(Slides)](https://gabrielececilia.github.io/talks/rcoll26-slides.pdf)
 * *Formal Methods for Reversible Concurrent Calculi: an Introduction*. Research Colloquium presentation, Augusta University, 8 August 2025. [(Slides)](https://gabrielececilia.github.io/talks/rcoll25-slides.pdf)
 * *A Formalization of the Reversible Concurrent Calculus CCSK<sup>P</sup> in Beluga*. [ICE 2025](https://www.discotec.org/2025/satellite/ice), Lille, 20 June 2025. [(Slides)](https://gabrielececilia.github.io/talks/ice25-slides.pdf)
@@ -36,6 +43,10 @@ Professional Services
 * PC member of the Artifact Evaluation Committee at [ICFP 2025](https://icfp25.sigplan.org/), [POPL 2026](https://popl26.sigplan.org/), [PLDI 2026](https://pldi26.sigplan.org/) and [ICFP 2026](https://icfp26.sigplan.org/).
 * External reviewer for [CORSE](https://www.discotec.org/2025/satellite/corse) and [RC 2026](https://reversible-computation.github.io/).
 * Student volunteer at [ICFP 2024](https://icfp24.sigplan.org/) and [FM 2024](https://www.fm24.polimi.it/).
+
+Mentoring
+------
+* Co-advised Lea Trogni, M.S. in Mathematics, University of Milan, Italy, July 2026. Thesis: *Formalizing Barbed Similarity for the π-Calculus in the Proof Assistant Beluga: A Case Study in Coinductive Reasoning*.
 
 Grants
 ------
