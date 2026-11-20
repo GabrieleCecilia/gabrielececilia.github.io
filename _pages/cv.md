@@ -40,7 +40,7 @@ Talks and Presentations
 
 Professional Services
 ------
-* PC member of the Artifact Evaluation Committee at [ICFP 2025](https://icfp25.sigplan.org/), [POPL 2026](https://popl26.sigplan.org/), [PLDI 2026](https://pldi26.sigplan.org/) and [ICFP 2026](https://icfp26.sigplan.org/).
+* PC member of the Artifact Evaluation Committee at [ICFP 2025](https://icfp25.sigplan.org/), [POPL 2026](https://popl26.sigplan.org/), [PLDI 2026](https://pldi26.sigplan.org/), [ICFP 2026](https://icfp26.sigplan.org/) and [POPL 2027](https://popl27.sigplan.org/).
 * External reviewer for [CORSE](https://www.discotec.org/2025/satellite/corse) and [RC 2026](https://reversible-computation.github.io/).
 * Student volunteer at [ICFP 2024](https://icfp24.sigplan.org/) and [FM 2024](https://www.fm24.polimi.it/).
 
@@ -51,3 +51,7 @@ Mentoring
 Grants
 ------
 * Programming Languages Mentoring Workshop ([PLMW](https://conf.researchr.org/home/icfp-splash-2025/PLMW-ICFP-SPLASH-2025)) at [ICFP-SPLASH 2025](https://conf.researchr.org/home/icfp-splash-2025) Travel Grant, October 2025.
+
+Leadership and Engagement
+------
+* President of the [ΔΛΔ student organization](https://augusta.presence.io/organization/delta-lambda-delta) since August 2025.
