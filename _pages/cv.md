@@ -54,4 +54,4 @@ Grants
 
 Leadership and Engagement
 ------
-* President of the [ΔΛΔ student organization](https://augusta.presence.io/organization/delta-lambda-delta) since August 2025.
+* President of the [ΔΛΔ student organization](https://augusta.presence.io/organization/delta-lambda-delta) since August 2026.
