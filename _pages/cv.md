@@ -29,7 +29,7 @@ Drafts
 
 Talks and Presentations
 ------
-* *Barbed Similarity for the π-Calculus in Beluga: A Case Study in Coinductive Reasoning*. Research Colloquium presentation, Augusta University, 1 October 2026. [(Slides)](https://gabrielececilia.github.io/talks/rcoll26b-slides.pdf)
+* *Barbed Similarity for the π-Calculus in Beluga: A Case Study in Coinductive Reasoning*. Research Colloquium presentation, Augusta University, 1 October 2026 [(Slides)](https://gabrielececilia.github.io/talks/rcoll26b-slides.pdf); seminar on Theoretical Computer Science, University of Brasilia, Department of Mathematics, 27 November 2026. [(Slides)](https://gabrielececilia.github.io/talks/brazil26-slides.pdf)
 * *Formalizing Reversible Concurrent Calculi in Beluga*. University of Bologna, 27 May 2026. [(Slides)](https://gabrielececilia.github.io/talks/bologna-slides.pdf)
 * *Formalizing the Metatheory of Programming Languages*. Research Colloquium presentation, Augusta University, 26 February 2026. [(Slides)](https://gabrielececilia.github.io/talks/rcoll26-slides.pdf)
 * *Formal Methods for Reversible Concurrent Calculi: an Introduction*. Research Colloquium presentation, Augusta University, 8 August 2025. [(Slides)](https://gabrielececilia.github.io/talks/rcoll25-slides.pdf)
